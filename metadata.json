@@ -1,0 +1,8 @@
+{
+  "name": "Remix: VOVedu - Tuyển Sinh Ngành PR",
+  "description": "Landing Page tuyển sinh và tư vấn ngành Quan hệ Công chúng (PR) cho Trường Cao đẳng Phát thanh Truyền hình - VOVedu, tích hợp trợ lý tuyển sinh AI hỗ trợ 24/7.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "lead_mock_1",
+    "fullName": "Nguyễn Thùy Linh",
+    "phone": "0987654321",
+    "email": "thuylinh.nguyen@gmail.com",
+    "highSchool": "THPT Hải Hậu A",
+    "yearOfBirth": "2008",
+    "province": "Nam Định",
+    "notes": "Em muốn tìm hiểu về phòng thu âm và cơ hội thực tập tại Đài VOV Hà Nội ạ.",
+    "createdAt": "2026-06-28T09:15:22.000Z",
+    "status": "enrolled"
+  },
+  {
+    "id": "lead_mock_2",
+    "fullName": "Trần Minh Đức",
+    "phone": "0912345678",
+    "email": "duc.tranminh@gmail.com",
+    "highSchool": "THPT Chuyên Biên Hòa",
+    "yearOfBirth": "2008",
+    "province": "Hà Nam",
+    "notes": "Phụ huynh đăng ký tư vấn học phí và ký túc xá cho con.",
+    "createdAt": "2026-06-29T14:30:10.000Z",
+    "status": "contacted"
+  },
+  {
+    "id": "lead_mock_3",
+    "fullName": "Lê Hải Yến",
+    "phone": "0934567890",
+    "email": "haiyen.le@gmail.com",
+    "highSchool": "THPT Chuyên Lương Văn Tụy",
+    "yearOfBirth": "2008",
+    "province": "Ninh Bình",
+    "notes": "Em rất thích làm Content Creator và sản xuất video TikTok, em muốn đăng ký sớm trước 31/7 để được miễn học phí kỳ đầu.",
+    "createdAt": "2026-06-30T07:22:45.000Z",
+    "status": "new"
+  },
+  {
+    "id": "lead_mock_4",
+    "fullName": "Phạm Tuấn Anh",
+    "phone": "0905556677",
+    "email": "tuananh.pham@yahoo.com",
+    "highSchool": "THPT Phủ Lý A",
+    "yearOfBirth": "2008",
+    "province": "Hà Nam",
+    "notes": "Em chưa có kinh nghiệm làm MC hay quay phim thì có học được ngành PR này không ạ?",
+    "createdAt": "2026-06-30T08:10:15.000Z",
+    "status": "new"
+  },
+  {
+    "id": "lead_mock_5",
+    "fullName": "Hoàng Khánh Vy",
+    "phone": "0977889900",
+    "email": "khanhvy.hoang@gmail.com",
+    "highSchool": "THPT Giao Thủy",
+    "yearOfBirth": "2008",
+    "province": "Nam Định",
+    "notes": "Đã gọi điện tư vấn, học sinh rất thích và chuẩn bị làm hồ sơ xét học bạ.",
+    "createdAt": "2026-06-27T11:45:00.000Z",
+    "status": "contacted"
+  }
+]
